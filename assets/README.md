@@ -1,0 +1,3 @@
+# Replaceable artwork
+
+Active photo URLs are in `photos.js`; replace those values to change the barber shop images. The photos are hosted by Unsplash and require an internet connection. Source pages: [Shrikant Ambawale](https://unsplash.com/photos/a-black-and-white-photo-of-a-barber-cutting-a-mans-hair-nSaGFZF2B8k), [Giuseppe Argenziano](https://unsplash.com/photos/grayscale-photography-of-inside-barber-shop-IJneOmEkO2A), and [Vitor Monthay](https://unsplash.com/photos/black-handled-scissors-beside-green-hair-comb-and-black-handled-scissors-Ehsvw7CEfb4). The SVG files are kept as local alternatives.
