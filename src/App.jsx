@@ -120,7 +120,7 @@ export default function App() {
       <section id="visit" className="visit-section bg-[#111] text-[#efefed]">
         <div className="mx-auto grid max-w-[1500px] gap-12 px-5 py-20 md:grid-cols-12 md:items-end md:px-8 md:py-28">
           <Reveal className="md:col-span-7"><p className="section-label text-white/45">05 / Come by</p><h2 className="mt-7 text-5xl font-normal leading-[1.02] tracking-[-.05em] md:text-7xl">Your chair<br/>is waiting.</h2></Reveal>
-          <div className="visit-info md:col-span-4 md:col-start-9"><p className="section-label text-white/45">Sample address</p><address>12 Rue Hassan II<br/>Chefchaouen, Morocco</address><button className="copy-address" onClick={copyAddress}>{copied ? 'Address copied ✓' : 'Copy address ↗'}</button><div className="hours-row"><span>EVERY DAY</span><span>11:00 TO 23:00</span></div><div className="hours-row"><span>QUESTIONS</span><a href="tel:+212604388456">06 04 38 84 56 ↗</a></div></div>
+          <div className="visit-info md:col-span-4 md:col-start-9"><p className="section-label text-white/45">Sample address</p><address>12 Rue Hassan II<br/>Chefchaouen, Morocco</address><button className="copy-address" onClick={copyAddress}>{copied ? 'Address copied ✓' : 'Copy address ↗'}</button><div className="hours-row"><span>EVERY DAY</span><span>11:00 TO 23:00</span></div><div className="hours-row"><span>QUESTIONS</span><a href="tel:+212687357519">06 87 35 75 19 ↗</a></div></div>
           <div className="visit-map md:col-span-4 md:col-start-9"><iframe title="Map to sample address in Chefchaouen" src="https://maps.google.com/maps?q=12%20Rue%20Hassan%20II%2C%20Chefchaouen%2C%20Morocco&z=15&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade"/><p>MOHAMMED CHARCHOUR · CHEFCHAOUEN</p></div>
         </div>
       </section>
@@ -130,7 +130,7 @@ export default function App() {
       <div className="mx-auto grid max-w-[1500px] gap-10 px-5 py-16 md:grid-cols-12 md:px-8 md:py-20">
         <div className="md:col-span-5"><p className="section-label text-white/40">Mohammed Charchour · Chefchaouen</p><a className="footer-title mt-6 block text-5xl font-normal tracking-[-.06em] md:text-7xl" href="#home">See you<br/>in the chair.</a></div>
         <div className="footer-links md:col-span-3 md:col-start-8"><a href="#services">Services ↗</a><a href="#appointments">Appointments ↗</a><a href="#academy">Academy ↗</a><a href="#visit">Find us ↗</a><a href="mailto:charchourmh@gmail.com">charchourmh@gmail.com ↗</a><a className="admin-link" href="/admin">Barber dashboard ↗</a></div>
-        <div className="footer-bottom flex flex-wrap justify-between gap-4 border-t border-white/20 pt-4 text-[9px] uppercase tracking-[.12em] text-white/45 md:col-span-12"><span>© 2026 Mohammed Charchour</span><a href="tel:+212604388456">+212 604 388 456</a><a href="#home">Back to top ↑</a></div>
+        <div className="footer-bottom flex flex-wrap justify-between gap-4 border-t border-white/20 pt-4 text-[9px] uppercase tracking-[.12em] text-white/45 md:col-span-12"><span>© 2026 Mohammed Charchour</span><a href="tel:+212687357519">+212 687 357 519</a><a href="#home">Back to top ↑</a></div>
       </div>
     </footer>
   </div>

@@ -7,7 +7,7 @@ npm install
 npm run dev
 ```
 
-Booking the form keeps the manual WhatsApp handoff: it opens a prefilled message to +212 604 388 456 for the visitor to send.
+Booking the form keeps the manual WhatsApp handoff: it opens a prefilled message to +212 687 357 519 for the visitor to send.
 
 The barber dashboard is at `/admin`. The first Discord webhook gets a clear appointment booked or completed embed. The second webhook gets the full Monday-to-Sunday calendar refreshed after either event. The dashboard lists appointments by week and lets the barber mark each visit complete. Keep webhook URLs and the dashboard PIN in private environment variables.
 

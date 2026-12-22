@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 
-const SHOP_NUMBER = '212604388456'
+const SHOP_NUMBER = '212687357519'
 const services = ['The classic cut', 'Skin and ritual', 'Beard trim']
 
 function todayInChefchaouen() {
