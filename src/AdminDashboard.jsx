@@ -28,6 +28,13 @@ function showDay(dateString) {
   return new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Casablanca', weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(`${dateString}T12:00:00Z`))
 }
 
+async function readApiResponse(response) {
+  const text = await response.text()
+  try { return JSON.parse(text) } catch {
+    throw new Error(`The Vercel API returned a non-JSON response (${response.status}). Redeploy the latest code and confirm the project root is website.`)
+  }
+}
+
 export default function AdminDashboard() {
   const [pin, setPin] = useState('')
   const [authenticated, setAuthenticated] = useState(false)
@@ -44,7 +51,7 @@ export default function AdminDashboard() {
     setError('')
     try {
       const response = await fetch(`/api/admin/appointments?week=${week}`, { headers: { 'x-admin-pin': pin }, cache: 'no-store' })
-      const data = await response.json()
+      const data = await readApiResponse(response)
       if (!response.ok) throw new Error(data.error || 'Could not load appointments.')
       setAppointments(data.appointments)
     } catch (reason) { setError(reason.message) } finally { setLoading(false) }
@@ -62,10 +69,10 @@ export default function AdminDashboard() {
     setError('')
     setToast('')
     try {
-      const response = await fetch(`/api/admin/appointments/${encodeURIComponent(appointment.id)}/complete`, {
+      const response = await fetch(`/api/admin/complete?id=${encodeURIComponent(appointment.id)}`, {
         method: 'POST', headers: { 'x-admin-pin': pin },
       })
-      const data = await response.json()
+      const data = await readApiResponse(response)
       if (!response.ok) throw new Error(data.error || 'Could not finish this appointment.')
       setAppointments(current => current.map(item => item.id === appointment.id ? data.appointment : item))
       setToast(data.notification?.eventSent && data.notification?.calendarSent

@@ -248,9 +248,10 @@ export function createApiHandler() {
         return json(res, 200, { appointments: (await readStoredAppointments(filePath)).filter(item => item.date >= weekStart && item.date < weekEnd) })
       }
 
-      const completeMatch = /^\/api\/admin\/appointments\/([^/]+)\/complete$/.exec(requestUrl.pathname)
-      if (req.method === 'POST' && completeMatch) {
-        const result = await completeStoredAppointment(filePath, decodeURIComponent(completeMatch[1]))
+      if (req.method === 'POST' && requestUrl.pathname === '/api/admin/complete') {
+        const id = requestUrl.searchParams.get('id')
+        if (!id) return json(res, 400, { error: 'Appointment ID is required.' })
+        const result = await completeStoredAppointment(filePath, id)
         if (!result.appointment) return json(res, 404, { error: 'Appointment not found.' })
         if (!result.changed) return json(res, 200, { appointment: result.appointment, notification: null })
         const appointments = await readStoredAppointments(filePath)
